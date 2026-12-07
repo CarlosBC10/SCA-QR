@@ -1,16 +1,22 @@
-SCA-QR | Sistema de Control de Accesos mediante QR
+# SCA-QR | Sistema de Control de Accesos mediante QR
 
 <p align="center">
   <img src="https://img.shields.io/badge/Estado-En%20operación-198754?style=for-the-badge" alt="Estado: En operación"/>
   <img src="https://img.shields.io/badge/Despliegue-3%20plantas-0d6efd?style=for-the-badge" alt="Despliegue: 3 plantas"/>
   <img src="https://img.shields.io/badge/Alcance-~2%2C500%20empleados-6f42c1?style=for-the-badge" alt="Alcance aproximado: 2500 empleados"/>
-</p><p align="center">
-  <strong>Una solución web para administrar, validar y registrar el acceso de personal interno y externo a instalaciones industriales.</strong>
-</p><p align="center">
-  Digitalización de procesos · Validación QR · Gestión de autorizaciones · Trazabilidad de accesos
-</p>---
+</p>
 
-Acerca del proyecto
+<p align="center">
+  <strong>Una solución web para administrar, validar y registrar el acceso de personal interno y externo a instalaciones industriales.</strong>
+</p>
+
+<p align="center">
+  Digitalización de procesos · Validación QR · Gestión de autorizaciones · Trazabilidad de accesos
+</p>
+
+---
+
+## Acerca del proyecto
 
 SCA-QR es un sistema web desarrollado para fortalecer el control de acceso físico en instalaciones industriales, mediante la identificación con códigos QR, la gestión digital de autorizaciones y el registro de movimientos de entrada y salida.
 
@@ -20,28 +26,31 @@ La solución sustituye procesos manuales por un flujo digital centralizado que p
 
 Más allá de agilizar el registro de accesos, SCA-QR contribuye a fortalecer la seguridad e integridad de la operación, reducir el riesgo de ingresos no autorizados y mejorar la organización de los movimientos del personal y de personas externas.
 
-Impacto de la implementación
+## Impacto de la implementación
 
 <p align="center">
   <img src="https://img.shields.io/badge/3-Plantas%20con%20despliegue-198754?style=for-the-badge" alt="3 plantas"/>
   <img src="https://img.shields.io/badge/~2%2C500-Empleados%20alcanzados-0d6efd?style=for-the-badge" alt="Aproximadamente 2500 empleados"/>
   <img src="https://img.shields.io/badge/QR-Validación%20digital-6f42c1?style=for-the-badge" alt="Validación QR"/>
-</p>Resultados y beneficios operativos
+</p>
 
-Área| Aportación
-Seguridad| Fortalecimiento de los controles de acceso y reducción del riesgo de ingresos no autorizados.
-Control operativo| Validación de entradas y salidas mediante reglas de negocio y autorizaciones.
-Gestión del personal| Administración de permisos, pases de salida y movimientos entre plantas.
-Control de externos| Registro y autorización de visitantes y contratistas mediante credenciales QR.
-Trazabilidad| Historial digital de eventos para consulta, seguimiento y auditoría.
-Organización| Centralización de procesos que anteriormente dependían de registros manuales.
-Supervisión| Herramientas para guardias, aprobadores y administradores según sus responsabilidades.
+### Resultados y beneficios operativos
 
-«El alcance de aproximadamente 2,500 empleados representa el personal contemplado en la operación del sistema. No es una cifra de usuarios simultáneos ni una medición de reducción porcentual de incidentes.»
+| Área | Aportación |
+| :--- | :--- |
+| **Seguridad** | Fortalecimiento de los controles de acceso y reducción del riesgo de ingresos no autorizados. |
+| **Control operativo** | Validación de entradas y salidas mediante reglas de negocio y autorizaciones. |
+| **Gestión del personal** | Administración de permisos, pases de salida y movimientos entre plantas. |
+| **Control de externos** | Registro y autorización de visitantes y contratistas mediante credenciales QR. |
+| **Trazabilidad** | Historial digital de eventos para consulta, seguimiento y auditoría. |
+| **Organización** | Centralización de procesos que anteriormente dependían de registros manuales. |
+| **Supervisión** | Herramientas para guardias, aprobadores y administradores según sus responsabilidades. |
+
+> «El alcance de aproximadamente 2,500 empleados representa el personal contemplado en la operación del sistema. No es una cifra de usuarios simultáneos ni una medición de reducción porcentual de incidentes.»
 
 ---
 
-¿Qué problema resuelve?
+## ¿Qué problema resuelve?
 
 En instalaciones industriales, controlar los movimientos de personal y visitantes requiere más que identificar a una persona en una entrada.
 
@@ -57,9 +66,9 @@ SCA-QR aborda estas necesidades mediante:
 - Registro y consulta de eventos de acceso.
 - Atención de situaciones que requieren revisión del personal de seguridad.
 
-Funcionalidades principales
+## Funcionalidades principales
 
-1. Validación de accesos mediante QR
+### 1. Validación de accesos mediante QR
 
 - Lectura de códigos QR desde kioskos con cámara.
 - Identificación de empleados y personas externas.
@@ -69,20 +78,21 @@ Funcionalidades principales
 - Respuesta visual del resultado del escaneo.
 - Registro de eventos autorizados, denegados o pendientes de revisión.
 
-2. Gestión de solicitudes y permisos
+### 2. Gestión de solicitudes y permisos
 
 El sistema contempla distintos escenarios operativos:
 
-Tipo de solicitud| Descripción
-Pase de salida| Autoriza la salida temporal de un empleado durante su jornada.
-Permiso interplantas| Gestiona traslados de empleados entre instalaciones.
-Permiso de entrada| Administra autorizaciones específicas de ingreso.
-Visita| Permite solicitar el acceso de personas externas.
-Contratista| Gestiona autorizaciones de acceso para personal contratista.
+| Tipo de solicitud | Descripción |
+| :--- | :--- |
+| **Pase de salida** | Autoriza la salida temporal de un empleado durante su jornada. |
+| **Permiso interplantas** | Gestiona traslados de empleados entre instalaciones. |
+| **Permiso de entrada** | Administra autorizaciones específicas de ingreso. |
+| **Visita** | Permite solicitar el acceso de personas externas. |
+| **Contratista** | Gestiona autorizaciones de acceso para personal contratista. |
 
 Las solicitudes cuentan con estados, vigencias y mecanismos de aprobación o rechazo.
 
-3. Credenciales para personas externas
+### 3. Credenciales para personas externas
 
 - Generación de códigos QR únicos para visitantes y contratistas.
 - Creación de credenciales digitales.
@@ -93,7 +103,7 @@ Las solicitudes cuentan con estados, vigencias y mecanismos de aprobación o rec
 
 Las credenciales de empleados se generan mediante un sistema externo; SCA-QR valida los códigos existentes, mientras que las credenciales para personas externas sí son generadas por la aplicación.
 
-4. Aprobaciones y control de autorizaciones
+### 4. Aprobaciones y control de autorizaciones
 
 - Bandejas de solicitudes pendientes.
 - Aprobación y rechazo según el rol y la planta correspondiente.
@@ -103,7 +113,7 @@ Las credenciales de empleados se generan mediante un sistema externo; SCA-QR val
 - Cancelación y expiración de solicitudes.
 - Notificaciones dentro de la aplicación y por correo electrónico.
 
-5. Kiosko de acceso
+### 5. Kiosko de acceso
 
 Interfaz diseñada para operar en puntos de entrada y salida:
 
@@ -114,7 +124,7 @@ Interfaz diseñada para operar en puntos de entrada y salida:
 - Seguimiento de eventos pendientes.
 - Integración con el panel de seguridad.
 
-6. Panel del personal de seguridad
+### 6. Panel del personal de seguridad
 
 - Consulta de eventos pendientes.
 - Resolución de revisiones de acceso.
@@ -123,7 +133,7 @@ Interfaz diseñada para operar en puntos de entrada y salida:
 - Búsqueda manual de personas cuando se requiere.
 - Supervisión de personas dentro de las instalaciones.
 
-7. Bitácora y trazabilidad
+### 7. Bitácora y trazabilidad
 
 Cada evento de acceso genera información para su seguimiento:
 
@@ -140,14 +150,15 @@ La bitácora permite consultar historiales, aplicar filtros y dar seguimiento a 
 
 ---
 
-Arquitectura general
+## Arquitectura general
 
 SCA-QR utiliza una arquitectura web basada en Laravel, con separación de responsabilidades entre controladores, servicios de negocio, modelos y vistas.
 
 La aplicación integra dos fuentes de información: su propia base de datos operativa y una base de datos existente que proporciona información del personal.
 
-Diagrama de arquitectura
+### Diagrama de arquitectura
 
+```mermaid
 flowchart TB
     subgraph CLIENTES["Interfaces de usuario"]
         EMP["Panel del empleado"]
@@ -183,9 +194,11 @@ flowchart TB
 
     MODEL --> SCA
     MODEL --> SITE
+```
 
-Flujo general de validación de acceso
+### Flujo general de validación de acceso
 
+```mermaid
 flowchart TD
     A["Persona presenta su credencial QR"] --> B["Kiosko captura el código"]
     B --> C["Backend recibe el escaneo"]
@@ -210,10 +223,11 @@ flowchart TD
     J --> N["Finalizar operación"]
     M --> O["Mostrar resultado en kiosko"]
     N --> O
+```
 
 ---
 
-Reglas de negocio y control operativo
+## Reglas de negocio y control operativo
 
 Una parte importante del desarrollo consistió en implementar reglas que contemplan situaciones reales de la operación industrial.
 
@@ -235,22 +249,23 @@ Estas condiciones hacen que la solución no dependa únicamente de leer un QR, s
 
 ---
 
-Roles y niveles de acceso
+## Roles y niveles de acceso
 
 El sistema implementa cinco perfiles principales:
 
-Rol| Responsabilidad
-Superadmin| Administración global de usuarios, roles y configuración.
-Admin| Supervisión y administración general de las operaciones.
-Aprobador| Revisión y autorización de solicitudes según su ámbito de responsabilidad.
-Empleado| Consulta y creación de solicitudes relacionadas con sus accesos.
-Guardia| Validación de credenciales y atención de eventos en los puntos de acceso.
+| Rol | Responsabilidad |
+| :--- | :--- |
+| **Superadmin** | Administración global de usuarios, roles y configuración. |
+| **Admin** | Supervisión y administración general de las operaciones. |
+| **Aprobador** | Revisión y autorización de solicitudes según su ámbito de responsabilidad. |
+| **Empleado** | Consulta y creación de solicitudes relacionadas con sus accesos. |
+| **Guardia** | Validación de credenciales y atención de eventos en los puntos de acceso. |
 
 Los permisos y la información disponible se delimitan de acuerdo con el rol y el alcance operativo correspondiente.
 
 ---
 
-Tecnologías utilizadas
+## Tecnologías utilizadas
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-8.3-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
@@ -260,23 +275,26 @@ Tecnologías utilizadas
   <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Blade-Templates-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade"/>
-</p>Tecnología| Aplicación dentro del proyecto
-PHP 8.3| Lenguaje principal del backend.
-Laravel 13.8| Framework de aplicación, rutas, controladores, middleware y servicios.
-MySQL| Persistencia de información operativa e integración con datos existentes.
-Eloquent ORM| Acceso y gestión de modelos de datos.
-Blade| Motor de plantillas para las interfaces web.
-JavaScript| Interactividad, kiosko y comportamiento de las interfaces.
-Tailwind CSS 4| Estilos y componentes visuales.
-Vite 8| Compilación y administración de recursos frontend.
-SimpleSoftwareIO QR Code| Generación de códigos QR.
-jsQR| Procesamiento y lectura de códigos QR en el navegador.
-Browsershot| Generación de credenciales imprimibles mediante Chrome headless.
-PHPUnit 12.5| Herramientas de pruebas del entorno de desarrollo.
+</p>
+
+| Tecnología | Aplicación dentro del proyecto |
+| :--- | :--- |
+| **PHP 8.3** | Lenguaje principal del backend. |
+| **Laravel 13.8** | Framework de aplicación, rutas, controladores, middleware y servicios. |
+| **MySQL** | Persistencia de información operativa e integración con datos existentes. |
+| **Eloquent ORM** | Acceso y gestión de modelos de datos. |
+| **Blade** | Motor de plantillas para las interfaces web. |
+| **JavaScript** | Interactividad, kiosko y comportamiento de las interfaces. |
+| **Tailwind CSS 4** | Estilos y componentes visuales. |
+| **Vite 8** | Compilación y administración de recursos frontend. |
+| **SimpleSoftwareIO QR Code** | Generación de códigos QR. |
+| **jsQR** | Procesamiento y lectura de códigos QR en el navegador. |
+| **Browsershot** | Generación de credenciales imprimibles mediante Chrome headless. |
+| **PHPUnit 12.5** | Herramientas de pruebas del entorno de desarrollo. |
 
 ---
 
-Organización técnica
+## Organización técnica
 
 De acuerdo con el inventario técnico de la versión V15, el proyecto cuenta con:
 
@@ -285,18 +303,22 @@ De acuerdo con el inventario técnico de la versión V15, el proyecto cuenta con
   <img src="https://img.shields.io/badge/21-Modelos%20Eloquent-198754?style=for-the-badge" alt="21 modelos"/>
   <img src="https://img.shields.io/badge/44-Vistas%20Blade-6f42c1?style=for-the-badge" alt="44 vistas"/>
   <img src="https://img.shields.io/badge/~15%2C400-Líneas%20PHP-343a40?style=for-the-badge" alt="15400 líneas PHP"/>
-</p>Componente| Organización
-Controladores| Gestión de solicitudes, escaneos, aprobaciones, usuarios y bitácora.
-Modelos| Entidades operativas y modelos de consulta de información del personal.
-Servicios| Reglas de acceso, presencia, configuración, credenciales y notificaciones.
-Form Requests| Validación de datos de entrada.
-Middleware| Control de roles, sesiones y restricciones de acceso.
-Vistas Blade| Interfaces organizadas por módulo y perfil.
-Comandos de consola| Expiración de solicitudes y verificación de integridad lógica de la bitácora.
-Tareas programadas| Ejecución automática de procesos de mantenimiento.
+</p>
 
-Organización conceptual del código
+| Componente | Organización |
+| :--- | :--- |
+| **Controladores** | Gestión de solicitudes, escaneos, aprobaciones, usuarios y bitácora. |
+| **Modelos** | Entidades operativas y modelos de consulta de información del personal. |
+| **Servicios** | Reglas de acceso, presencia, configuración, credenciales y notificaciones. |
+| **Form Requests** | Validación de datos de entrada. |
+| **Middleware** | Control de roles, sesiones y restricciones de acceso. |
+| **Vistas Blade** | Interfaces organizadas por módulo y perfil. |
+| **Comandos de consola** | Expiración de solicitudes y verificación de integridad lógica de la bitácora. |
+| **Tareas programadas** | Ejecución automática de procesos de mantenimiento. |
 
+### Organización conceptual del código
+
+```text
 SCA-QR/
 │
 ├── app/
@@ -330,18 +352,19 @@ SCA-QR/
 ├── tests/
 ├── composer.json
 └── package.json
+```
 
-Estructura representativa basada en el inventario técnico documentado de V15.
+*Estructura representativa basada en el inventario técnico documentado de V15.*
 
 ---
 
-Desarrollo y participación
+## Desarrollo y participación
 
-Responsable principal del desarrollo de SCA-QR.
+**Responsable principal del desarrollo de SCA-QR.**
 
 Mi participación abarcó el ciclo de vida del proyecto, desde el análisis de las necesidades operativas hasta la implementación y puesta en marcha.
 
-Responsabilidades desempeñadas
+### Responsabilidades desempeñadas
 
 - Participación en reuniones con stakeholders y usuarios involucrados en la operación.
 - Análisis de necesidades y levantamiento de requerimientos.
@@ -354,7 +377,7 @@ Responsabilidades desempeñadas
 - Capacitación a usuarios para la operación del sistema.
 - Preparación del entorno y despliegue local sobre Ubuntu Server.
 
-Organización del trabajo
+### Organización del trabajo
 
 El desarrollo se llevó a cabo con un enfoque ágil, incorporando prácticas de Scrum y Extreme Programming (XP).
 
@@ -364,7 +387,7 @@ La colaboración con los involucrados permitió ajustar progresivamente la soluc
 
 ---
 
-Despliegue e implementación
+## Despliegue e implementación
 
 SCA-QR fue desplegado en un entorno local basado en Ubuntu Server, preparado para dar servicio a las instalaciones donde opera el sistema.
 
@@ -381,7 +404,7 @@ El despliegue implicó no solo desarrollar la aplicación, sino preparar el ento
 
 ---
 
-Consideraciones de seguridad y confidencialidad
+## Consideraciones de seguridad y confidencialidad
 
 Por tratarse de una solución utilizada en un entorno industrial real, este repositorio de portafolio describe sus capacidades y arquitectura general sin publicar información operativa sensible.
 
@@ -396,7 +419,7 @@ Se omiten deliberadamente:
 
 ---
 
-Aprendizajes y experiencia técnica
+## Aprendizajes y experiencia técnica
 
 El desarrollo de SCA-QR representó una experiencia integral de ingeniería de software, al involucrar tanto decisiones técnicas como necesidades reales de negocio.
 
